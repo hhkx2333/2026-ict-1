@@ -1,0 +1,7 @@
+services:
+  migrate:
+    image: ict-grading:fd39727-ecs
+  web:
+    image: ict-grading:fd39727-ecs
+  worker:
+    image: ict-grading:fd39727-ecs

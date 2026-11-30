@@ -1,0 +1,12 @@
+services:
+  web:
+    environment:
+      C_ALLOW_LIVE: "true"
+  worker:
+    env_file:
+      - secrets/ecs-maas.env
+    environment:
+      C_ALLOW_LIVE: "true"
+      GRADING_TIMEOUT: "60"
+      GRADING_MAX_TOKENS: "2048"
+      GRADING_ALIGN_QUOTES: "true"
