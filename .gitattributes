@@ -46,3 +46,5 @@
 "tests/test_quality_and_experiments.py" -text
 "tests/test_workflows.py" -text
 "SOURCE_MANIFEST.json" -text
+# Preserve the original bytes of exported verification evidence.
+docs/evidence/**/*.csv -text

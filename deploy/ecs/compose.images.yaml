@@ -1,0 +1,5 @@
+services:
+  postgres:
+    image: public.ecr.aws/docker/library/postgres:16-alpine
+  redis:
+    image: public.ecr.aws/docker/library/redis:7-alpine
